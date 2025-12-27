@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>arman0legendry • جوک‌های خفن و متنوع</title>
+  <meta name="description" content="سایت جوک‌های فارسی و انگلیسی با فیلتر، جستجو، رندوم و علاقه‌مندی‌ها. کاملاً خوداتکا.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1020;--card:#1a1c3a;--accent:#7c5cff;--accent-2:#21d4fd;--text:#ffffff;
+      --muted:#b7b7d0;--border:#3f4169;--hover:#2a2c52;--danger:#ff4d67;--success:#29d398;
+      --shadow:0 10px 30px rgba(0,0,0,0.35);--radius:16px;--gap:18px;--grid-w:1200px;
+    }
+    *{box-sizing:border-box} html,body{height:100%;background:var(--bg);color:var(--text);font-family:"Vazirmatn",Tahoma,system-ui}
+    body{margin:0;display:flex;flex-direction:column}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,#141536 0%,#121330 100%);
+      border-bottom:1px solid var(--border);padding:18px;box-shadow:var(--shadow)}
+    .container{max-width:var(--grid-w);margin:0 auto;padding:0 16px}
+    .brand{display:flex;align-items:center;gap:12px;justify-content:space-between}
+    .brand-left{display:flex;align-items:center;gap:12px}
+    .logo{width:42px;height:42px;border-radius:14px;background:radial-gradient(circle at 30% 30%,var(--accent),var(--accent-2));
+      border:1px solid var(--border);box-shadow:0 6px 20px rgba(124,92,255,0.35)}
+    .title{font-weight:800;font-size:18px} .subtitle{font-size:12px;color:var(--muted)}
+    .actions{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{height:40px;padding:0 14px;border-radius:12px;border:1px solid var(--border);background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;color:#fff} .btn.ghost{background:transparent;border-color:#2f3161;color:#ddd}
+    .btn.success{background:var(--success);color:#00140d} .btn.danger{background:var(--danger)}
+    main{flex:1} .grid{display:grid;grid-template-columns:280px 1fr;gap:var(--gap);max-width:var(--grid-w);margin:20px auto;padding:0 16px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+    .chip-group{display:flex;flex-direction:column;gap:10px}
+    .chip{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;border:1px solid var(--border);border-radius:999px;cursor:pointer;color:#dfe0ff;background:transparent}
+    .chip.active{background:var(--accent);border-color:#6b4cf5;color:#fff}
+    .toolbar{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;margin-bottom:12px}
+    .search{display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:#121335;color:#fff}
+    .search input{all:unset;flex:1;font-size:14px;color:#fff}
+    .stats{color:var(--muted);font-size:13px}
+    .jokes{display:grid;grid-template-columns:repeat(3,minmax(240px,1fr));gap:12px}
+    .joke{padding:14px;border-radius:14px;border:1px solid var(--border);background:linear-gradient(180deg,#222455 0%,#242659 100%)}
+    .joke-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+    .joke-tag{font-size:12px;color:#bfc0e6}
+    .fav{background:transparent;border:1px solid #49508f;color:#e9eaff;border-radius:10px;height:30px;padding:0 10px;cursor:pointer}
+    .fav.active{background:#ffd85a;color:#1a1c3a;border-color:#c9a844}
+    .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.55);display:none;align-items:center;justify-content:center;z-index:100}
+    .modal{width:min(640px,90vw);background:var(--card);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);padding:18px}
+    .modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+    .close{background:transparent;border:1px solid var(--border);height:34px;border-radius:10px;color:#fff;cursor:pointer}
+    footer{border-top:1px solid var(--border);background:#121330}
+    .foot{max-width:var(--grid-w);margin:0 auto;padding:18px 16px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    .links{display:flex;gap:12px} .links a{color:#9aa0ff;text-decoration:none;border-bottom:1px dashed #4b4e88}
+    @media (max-width:1024px){.grid{grid-template-columns:1fr}} @media (max-width:760px){.toolbar{grid-template-columns:1fr}.jokes{grid-template-columns:repeat(2,minmax(200px,1fr))}}
+    @media (max-width:480px){.jokes{grid-template-columns:1fr}.logo{width:36px;height:36px}.title{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div class="brand-left">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="title">arman0legendry • جوک‌های خفن و متنوع</div>
+          <div class="subtitle">فیلتر، جستجو، علاقه‌مندی‌ها، رندوم — سریع و خوداتکا</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="randomBtn" aria-label="نمایش جوک تصادفی">بزن بخند (رندوم)</button>
+        <button class="btn secondary" id="favoritesBtn" aria-label="نمایش علاقه‌مندی‌ها">❤️ علاقه‌مندی‌ها</button>
+        <button class="btn ghost" id="clearFavs" aria-label="پاک کردن علاقه‌مندی‌ها">🗑️ پاک کردن</button>
+        <button class="btn" id="supportBtn" aria-label="حمایت مالی">💖 حمایت مالی</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid container">
+      <aside class="card" aria-label="فیلتر دسته‌بندی">
+        <div class="chip-group" id="filters">
+          <button class="chip active" data-cat="all">همه</button>
+          <button class="chip" data-cat="ice">🥶 یخ و بی‌مزه</button>
+          <button class="chip" data-cat="uncle">👨‍🦱 شوهرعمه‌ای</button>
+          <button class="chip" data-cat="school">🧑‍🎓 مدرسه‌ای</button>
+          <button class="chip" data-cat="tech">💻 دیجیتالی</button>
+          <button class="chip" data-cat="english">🌍 English Jokes</button>
+        </div>
+      </aside>
+
+      <section class="card" aria-live="polite">
+        <div class="toolbar">
+          <div class="search">
+            <span>🔎</span>
+            <input id="searchInput" type="text" placeholder="جستجوی جوک‌ها... مثلاً: اینترنت، مدرسه، laptop">
+            <button class="btn ghost" id="clearSearch">پاک</button>
+          </div>
+          <div class="stats" id="stats">نمایش 0 جوک • دسته: همه</div>
+          <div>
+            <button class="btn success" id="sortAsc">مرتب ↑</button>
+            <button class="btn danger" id="sortDesc">مرتب ↓</button>
+          </div>
+        </div>
+        <div class="jokes" id="jokes"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div id="modalTitle">جوک رندوم</div>
+        <button class="close" id="closeModal">بستن</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div>© 2025 arman0legendry • ساخته با عشق و یه چاشنی مامابزرگ والت 😂</div>
+      <div class="links">
+        <a href="#" id="report">گزارش جوک تکراری</a>
+        <a href="#" id="about">درباره</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // داده‌های خوداتکا — داخل فایل (بدون API خارجی)
+    const faIce = [
+      {cat:'ice', text:'🥶 چرا یارو رفت کنار کولر؟ چون می‌خواست باهاش سلفی یخی بگیره!'},
+      {cat:'ice', text:'🥶 یکی گفت جوک بگو؛ گفت: هاها... یخ زدم!'},
+      {cat:'ice', text:'🥶 انقدر بی‌مزه بود که بستنی‌ها ازش فاصله گرفتن!'},
+      {cat:'ice', text:'🥶 گفت چرا همیشه ساکتی؟ گفت: چون یخ کردم!'},
+      {cat:'ice', text:'🥶 جوکش این‌قدر یخ بود که پنگوئن‌ها کف زدن!'},
+      {cat:'ice', text:'🥶 گفت چرا نمی‌خندی؟ گفت: دندونام یخ زده!'},
+      {cat:'ice', text:'🥶 جوک گفت، همه رفتن بخاری روشن کردن!'},
+      {cat:'ice', text:'🥶 گفت چرا بی‌مزه‌ای؟ گفت: رژیم یخ گرفتم!'},
+      {cat:'ice', text:'🥶 یخچال همیشه خونسرده چون کولر داره!'},
+      {cat:'ice', text:'🥶 انقدر یخ بود که پنگوئن‌ها دورش جمع شدن!'}
+    ];
+    const faUncle = [
+      {cat:'uncle', text:'👨‍🦱 شوهرعمه گفت اینترنت قطع شد؛ بالاخره خانواده‌مو دیدم!'},
+      {cat:'uncle', text:'👨‍🦱 وای‌فای مثل عشق می‌مونه؛ قطع بشه همه ناراحت میشن!'},
+      {cat:'uncle', text:'👨‍🦱 رفتم دکتر؛ گفت شارژر بگیر حال‌ت خوب می‌شه!'},
+      {cat:'uncle', text:'👨‍🦱 حتی تو خواب آنلاینم!'},
+      {cat:'uncle', text:'👨‍🦱 عاشق مودمم چون چراغاش چشمک می‌زنن!'},
+      {cat:'uncle', text:'👨‍🦱 وقتی برق رفت فهمیدم زندگی آف‌لاین چیه!'},
+      {cat:'uncle', text:'👨‍🦱 خودمو آپدیت کردم: کمتر غر بزنم!'},
+      {cat:'uncle', text:'👨‍🦱 لپ‌تاپ خاموشه چون خودم روشنم!'},
+      {cat:'uncle', text:'👨‍🦱 ده دقیقه بدون اینترنت زنده موندم—قهرمانم؟'},
+      {cat:'uncle', text:'👨‍🦱 مودم مثل عشقِ اول!'}
+    ];
+    const faSchool = [
+      {cat:'school', text:'🧑‍🎓 معلم: چرا دیر اومدی؟ شاگرد: اینترنت خواب بود!'},
+      {cat:'school', text:'🧑‍🎓 تکلیف ننوشتم چون لپ‌تاپ قهر کرده بود!'},
+      {cat:'school', text:'🧑‍🎓 درس خوندم؛ اینترنت بیشتر از من خوند!'},
+      {cat:'school', text:'🧑‍🎓 نخوندم چون وای‌فای قطع بود!'},
+      {cat:'school', text:'🧑‍🎓 نمره کم شد چون اینترنت کند بود!'},
+      {cat:'school', text:'🧑‍🎓 کتاب نخوندم چون گوگل نبود!'},
+      {cat:'school', text:'🧑‍🎓 مشق ننوشتم چون کیبورد خراب بود!'},
+      {cat:'school', text:'🧑‍🎓 دیر کردم چون مودم ریست شد!'},
+      {cat:'school', text:'🧑‍🎓 جواب ندادم چون سرور خواب بود!'},
+      {cat:'school', text:'🧑‍🎓 کلاس قطع شد؛ اینترنت قهر کرد!'}
+    ];
+    const faTech = [
+      {cat:'tech', text:'💻 به کامپیوتر گفتم استراحت می‌خوام؛ تبلیغ کیت‌کت اومد!'},
+      {cat:'tech', text:'💻 گوشی گفت حافظه پره؛ گفتم رژیم بگیر!'},
+      {cat:'tech', text:'💻 لپ‌تاپ هنگ کرد؛ گفت مدیتیشن بودم!'},
+      {cat:'tech', text:'💻 اینترنت کند شد چون خوابش گرفت!'},
+      {cat:'tech', text:'💻 شارژ تموم شد چون عاشقتم!'},
+      {cat:'tech', text:'💻 صفحه سیاهه چون دلش گرفته!'},
+      {cat:'tech', text:'💻 آپدیت نمی‌شم چون حال ندارم!'},
+      {cat:'tech', text:'💻 هنگ کردم چون فکر کردم!'},
+      {cat:'tech', text:'💻 وای‌فای قطع شد چون قهر کردم!'},
+      {cat:'tech', text:'💻 روشن نمی‌شم چون خوابم میاد!'}
+    ];
+    const enList = [
+      {cat:'english', text:'🌍 Why don’t scientists trust atoms? Because they make up everything!'},
+      {cat:'english', text:'🌍 I told my computer I needed a break—so it froze.'},
+      {cat:'english', text:'🌍 The math book was sad: too many problems.'},
+      {cat:'english', text:'🌍 The scarecrow won an award: outstanding in his field.'},
+      {cat:'english', text:'🌍 Parallel lines have so much in common—but never meet.'},
+      {cat:'english', text:'🌍 Programmers dislike nature: too many bugs.'},
+      {cat:'english', text:'🌍 My computer went to the doctor—it caught a virus.'},
+      {cat:'english', text:'🌍 The student ate his homework—it was a piece of cake.'},
+      {cat:'english', text:'🌍 Smartphone went to school—to improve its reception.'},
+      {cat:'english', text:'🌍 The bicycle fell over—it was two-tired.'}
+    ];
+
+    // حالت و عناصر
+    const state = { cat:'all', search:'', favs:new Set(), sort:'none', showFavs:false };
+    const jokesEl = document.getElementById('jokes');
+    const statsEl = document.getElementById('stats');
+    const filtersEl = document.getElementById('filters');
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearch');
+    const favoritesBtn = document.getElementById('favoritesBtn');
+    const clearFavsBtn = document.getElementById('clearFavs');
+    const sortAscBtn = document.getElementById('sortAsc');
+    const sortDescBtn = document.getElementById('sortDesc');
+    const randomBtn = document.getElementById('randomBtn');
+    const supportBtn = document.getElementById('supportBtn');
+    const modalBackdrop = document.getElementById('modalBackdrop');
+    const closeModalBtn = document.getElementById('closeModal');
+    const modalBody = document.getElementById('modalBody');
+
+    const allData = [...faIce, ...faUncle, ...faSchool, ...faTech, ...enList];
+
+    // self-reliance: ذخیره محلی علاقه‌مندی‌ها
+    const LS_KEY = 'arman0legendry:favs';
+    function loadFavs(){ try{ const raw = localStorage.getItem(LS_KEY); if(raw){ JSON.parse(raw).forEach(t=>state.favs.add(t)); } }catch(e){} }
+    function saveFavs(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(Array.from(state.favs))); }catch(e){} }
+
+    function filteredJokes(){
+      let arr = allData.slice();
+      if(state.cat!=='all') arr = arr.filter(j=>j.cat===state.cat);
+      if(state.search){ const q = state.search.toLowerCase(); arr = arr.filter(j=>j.text.toLowerCase().includes(q)); }
+      if(state.showFavs){ arr = arr.filter(j=>state.favs.has(j.text)); }
+      if(state.sort==='asc'){ arr.sort((a,b)=>a.text.localeCompare(b.text,'fa')); }
+      else if(state.sort==='desc'){ arr.sort((a,b)=>b.text.localeCompare(a.text,'fa')); }
+      return arr;
+    }
+
+    function render(){
+      const data = filteredJokes();
+      jokesEl.innerHTML = data.map(j=>`
+        <article class="joke" tabindex="0" aria-label="جوک">
+          <div class="joke-head">
+            <div class="joke-tag">دسته: ${tagName(j.cat)}</div>
+            <button class="fav ${state.favs.has(j.text)?'active':''}" data-text="${escapeAttr(j.text)}">
+              ${state.favs.has(j.text)?'★ ذخیره شد':'☆ ذخیره'}
+            </button>
+          </div>
+          <div>${j.text}</div>
+        </article>
+      `).join('');
+      statsEl.textContent = \`نمایش \${data.length} جوک • دسته: \${state.showFavs?'علاقه‌مندی‌ها':state.cat}\`;
+    }
+
+    function tagName(cat){
+      switch(cat){
+        case 'ice': return 'یخ و بی‌مزه 🥶';
+        case 'uncle': return 'شوهرعمه‌ای 👨‍🦱';
+        case 'school': return 'مدرسه‌ای 🧑‍🎓';
+        case 'tech': return 'دیجیتالی 💻';
+        case 'english': return 'English 🌍';
+        default: return 'نامشخص';
+      }
+    }
+    function escapeAttr(s){return s.replace(/"/g,'&quot;')}
+
+    // رویدادها
+    filtersEl.addEventListener('click',e=>{
+      const btn = e.target.closest('.chip'); if(!btn) return;
+      document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+      btn.classList.add('active'); state.cat = btn.dataset.cat; state.showFavs = false; render();
+    });
+    searchInput.addEventListener('input',e=>{ state.search = e.target.value.trim(); render(); });
+    clearSearchBtn.addEventListener('click',()=>{ searchInput.value=''; state.search=''; render(); });
+    jokesEl.addEventListener('click',e=>{
+      const btn = e.target.closest('.fav'); if(!btn) return;
+      const t = btn.dataset.text.replace(/&quot;/g,'"');
+      if(state.favs.has(t)) state.favs.delete(t); else state.favs.add(t);
+      saveFavs(); render();
+    });
+    favoritesBtn.addEventListener('click',()=>{
+      state.showFavs = !state.showFavs;
+      favoritesBtn.classList.toggle('success', state.showFavs);
+      favoritesBtn.textContent = state.showFavs ? '❤️ فقط علاقه‌مندی‌ها' : '❤️ علاقه‌مندی‌ها';
+      render();
+    });
+    clearFavsBtn.addEventListener('click',()=>{ state.favs.clear(); saveFavs(); render(); });
+    sortAscBtn.addEventListener('click',()=>{ state.sort='asc'; render(); });
+    sortDescBtn.addEventListener('click',()=>{ state.sort='desc'; render(); });
+    randomBtn.addEventListener('click',()=>{
+      const pool = filteredJokes(); const pick = pool[Math.floor(Math.random()*pool.length)];
+      modalBody.textContent = pick? pick.text : 'لیست خالیه!'; modalBackdrop.style.display='flex';
+    });
+    closeModalBtn.addEventListener('click',()=> modalBackdrop.style.display='none');
+    modalBackdrop.addEventListener('click',(e)=>{ if(e.target===modalBackdrop) modalBackdrop.style.display='none'; });
+
+    // لینک دونیت درست (Reymit)
+    document.getElementById('supportBtn').addEventListener('click',()=>{
+      window.open('https://reymit.ir/arman0legendry','_blank');
+    });
+
+    loadFavs(); render();
+  </script>
+</body>
+</html>
